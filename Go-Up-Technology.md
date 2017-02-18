@@ -14,7 +14,7 @@
 <p>* Improve your code’s performance during the conversion to make your new application even better</p>
 <p>* NO code freeze means your Magic Software migration is risk free, as is our try before you buy model</p>
 <p>&nbsp;</p><p>&nbsp;</p>
-<p>Want to migrate your Magic Application to .NET?</p>
+<h3>Want to migrate your Magic Application to .NET?</h3>
 <p>Visit <a href="https://goupte.com/">https://goupte.com </a> to learn more about our patented technology and <a href="https://goupte.com/magic-software-migration/"> Go .Net</a> , our 100% automated tool for converting Magic applications to .NET.</p>
-<p>Read more about <a href=": https://goupte.com/blog/converting-magic-software-net/">.Net migration of Magic software application</a>
+<p>Read more about <a href="https://goupte.com/blog/converting-magic-software-net/">.Net migration of Magic software application</a>
 <p>
